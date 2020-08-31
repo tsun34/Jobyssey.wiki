@@ -1,0 +1,6 @@
+- [ ] User authorization: sign up and log in
+- [ ] Demo user for easy presentation 
+- [ ] Logged in users can create new jobs, as well as edit and delete existing jobs. 
+- [ ] Visualization generator tracks job searching progress and creates an intuitive diagram of each stage of the job searching progress.
+- [ ] Users can not only search jobs by stage/company/etc, but also explore more company info/comment.
+- [ ] Company boards let users search companies by names and leave comments as anonymous.
